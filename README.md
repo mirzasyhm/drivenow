@@ -82,12 +82,3 @@ The application follows a strict **Layered Architecture** to ensure separation o
 4.  **Access**
     Open browser at: [http://localhost:8081/](http://localhost:8081/)
 
-## 📸 Screenshots
-*(Add screenshots of your Home Page, Car List, and Booking Page here)*
-
-## 👨‍💻 Author
-**[Your Name]**  
-*Aspiring Java Enterprise Engineer*  
-
----
-*Built as a portfolio project to demonstrate proficiency in Core Java Web Technologies.*
